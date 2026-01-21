@@ -1,0 +1,9 @@
+5G connection
+
+5G module Quectel 500Q
+
+scans for 5g towers
+
+connects to nearest tower
+
+establish secure connection wwith cloud or remote server

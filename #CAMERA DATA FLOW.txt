@@ -1,0 +1,9 @@
+#CAMERA DATA FLOW
+
+camera captures the video feed
+
+R-Pi process the video feed
+
+sending the data via 5G module
+
+Data received and displayed on farmers mobile app

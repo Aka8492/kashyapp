@@ -1,0 +1,11 @@
+#FIELD MAPPING
+
+Robot goes to each corner of the field & record the coordinates using NEO 6M gps module
+
+GPS coordinates converted into X-Y coordinates
+
+grids are created using x-y coordinates
+
+wwaypoints are set
+
+robots are programmed to sow the seed aat waypoints only & aaccurately

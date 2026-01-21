@@ -1,0 +1,15 @@
+#DATA TRAANSMISSION VIA 5G
+
+data collection
+
+R-Pi process the data
+
+5G module transmit the data at high speed continuously
+                       |
+                       |
+   ____________________|__________________
+   |                                     |
+   |                                     |
+Data is uploaded to             data is sent to mobile app
+the cloud so that data can      also for farmers to access 
+be analyzed by AI Models        useful information

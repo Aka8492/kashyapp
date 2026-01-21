@@ -1,0 +1,23 @@
+#SEED DISPENSING & SINGULATION SYSTEM
+
+1.seeds stored in tank
+
+2.seeds enter into triple layer shutter plate pipe
+
+3.shutters are controlled by servo motor for precise movement of shutter
+
+4.seed reaches 1st shutter & and shutter starts opening very slowly
+
+5.as a batch of seed falls through it ultrasonic sensor detects it and immediately closes the opening
+
+6.seed reaches the 2nd shutter 
+
+7.process 4&5 repeates
+
+8.seedd reaches 3rd shutter
+
+9.process 4&5 again repeats
+
+10.at final stage 1 seed remains in pipe
+
+11.seed sent to dispenser

@@ -1,0 +1,37 @@
+#WORKFLOW
+
+ System initialization
+
+ R-pi boots up
+
+ Sensors,motor driver,camera & 5G module set-up
+
+ farmer chooses the seed type of seed through graphical user interface
+
+ system reads physical chaaracterstics of seed(size)
+
+ various sensors reads environmental conditions
+
+ gps module captures satellite for accurate location
+
+ robot goes to each corner of field to record gps coordinates
+
+ gps coordinates converted into x-y coordinates
+
+ using x-y coordinates grids are created
+
+ waypoints set(where seed have to be sowed)
+
+ seed sowing mechanism starts 
+
+ robot moves to the defined waypoints 
+
+ sow the seed 
+
+ moves to next waypoint
+
+ and continues
+
+ when robot has to take a u turn it performs in place rotation
+
+ stops when whole field is completed

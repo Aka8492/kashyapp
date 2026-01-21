@@ -1,0 +1,17 @@
+#SEED SOWING MECHANISM
+
+process starts with moisture sensor inserted in soil
+
+calculates proper depth and moisture
+
+depth, moisture, seed type & soil type fed as input in ai model
+
+output of ai model is sent to microprocessor
+
+microprocessor gives command to plough gear to move the plough to certain depth as advised by ai model
+
+plough cuts the soil and make space for seed sowing
+
+seed then dropped through dispenser in the furrow made by plough 
+
+soil coverer installed at the back-end of robot covers the seed with soil

@@ -1,0 +1,13 @@
+system initialization
+
+R-pi boots up
+
+sensors, motor driver, camera & 5g module set up
+
+farmer chooses the type of seed through graphical user interface
+
+system measures rough size of seed
+
+various sensors reads different environmental condition
+
+gps module connects to satellite for accurate location gathering

@@ -1,0 +1,11 @@
+#RECHARGING SYSTEM
+
+solar panel              Via home electricity
+     |                            |
+     |____________________________|
+                   |
+           charger controller
+                   |
+         Battery management system
+                   |
+             Battery pack

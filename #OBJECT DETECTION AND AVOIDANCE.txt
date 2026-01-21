@@ -1,0 +1,9 @@
+#OBJECT DETECTION AND AVOIDANCE
+
+ultrasonic sensor & AI vision camera
+
+detects the object
+
+recalculate the path 
+
+back to the planned paath
